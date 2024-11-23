@@ -1,0 +1,9 @@
+{
+  "module": {
+    "name": "vcodelib",
+    "type": "har",
+    "deviceTypes": [
+      "default"
+    ]
+  }
+}
