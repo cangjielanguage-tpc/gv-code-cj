@@ -1,6 +1,7 @@
 <div align="center">
-<h1>vcode4cj</h1>
+<h1>gv-code-cj</h1>
 </div>
+
 
 <p align="center">
 <img alt="" src="https://img.shields.io/badge/release-v0.0.1-brightgreen" style="display: inline-block;" />
@@ -12,7 +13,7 @@
 
 ## 介绍
 
-vcode4cj是一个带干扰线和干扰点的字母数字验证码组件
+gv-code-cj是一个带干扰线和干扰点的字母数字验证码组件
 <p align="left">
 <img src="doc/assets/vcode.png"  width="30%">
 </p>
