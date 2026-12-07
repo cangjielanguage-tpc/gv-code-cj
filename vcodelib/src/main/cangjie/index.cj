@@ -1,7 +1,3 @@
-/*
- * Copyright (c) Huawei Technologies Co., Ltd. 2024-2024. All rights reserved.
- */
-
 package vcodelib
 
 internal import ohos.base.*
@@ -11,7 +7,7 @@ import ohos.state_macro_manage.Entry
 import ohos.state_macro_manage.Component
 import ohos.state_macro_manage.Link
 import std.math.abs
-import std.math.MathExtension
+import std.math.FloatingPoint
 import std.random.Random
 
 @Component
@@ -113,9 +109,9 @@ public class VCodeComponent {
             }
             context.font(size: 40.px, family: "sans-serif")
             context.translate(x, y)
-            context.rotate(Float64(deg) * Float64.PI / Float64(180))
+            context.rotate(Float64(deg) * Float64.getPI() / Float64(180))
             context.fillText(txt, 0, 0)
-            context.rotate(Float64(-deg) * Float64.PI / Float64(180))
+            context.rotate(Float64(-deg) * Float64.getPI() / Float64(180))
             context.translate(-x, -y)
         }
 
@@ -136,7 +132,7 @@ public class VCodeComponent {
                 context.strokeStyle(UInt32(this.randomColor(0, 255)))
                 context.beginPath()
                 context.arc(Float64(this.randomNum(0, this.width)), Float64(this.randomNum(0, this.height)), Float64(1),
-                    Float64(0), Float64(2) * Float64.PI)
+                    Float64(0), Float64(2) * Float64.getPI())
                 context.fill()
             }
         }
@@ -184,7 +180,7 @@ public class VCodeComponent {
     /**
      * 刷新验证码
      */
-    public func refreshCode() {
-        return this.draw(this.context)
+    public func refreshCode(): Unit {
+        this.draw(this.context)
     }
 }
